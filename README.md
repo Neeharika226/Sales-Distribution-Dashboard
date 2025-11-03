@@ -1,2 +1,21 @@
 # Sales-Distribution-Dashboard
-An interactive Power BI dashboard that visualizes sales performance across regions, categories, and time periods. It provides key business insights through dynamic KPIs, charts, and filters for data-driven decision-making.
+This project is an interactive Sales Distribution Dashboard built in Power BI.
+It provides insights into key sales metrics such as:
+
+Regional and category-wise sales distribution
+
+Total revenue and profit analysis
+
+Dynamic filtering and data-driven visuals
+
+🔹 Tools Used: Power BI, Excel dataset
+🔹 Dataset Source:**Dataset Source:** [Lean Excel Solutions Dataset](https://leanexcelsolutions.com/sales-distribution-dashboard-in-excel-and-power-bi/)
+
+
+🔹 Key Features:
+
+KPI cards for sales and profit tracking
+
+Visualized sales distribution by region and product
+
+Easy-to-read dashboard for decision-making
